@@ -22,13 +22,6 @@ A professional medical administration panel designed for MBBS (Bachelor of Medic
 
 ## Project Structure
 
-```
-Medical_AdminPanel/
-├── index.html          # Main admin panel interface
-├── images/             # Image assets directory
-└── README.md          # Project documentation (this file)
-```
-
 ## Getting Started
 
 ### Prerequisites
